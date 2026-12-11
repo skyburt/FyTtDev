@@ -1,13 +1,3 @@
-<!--
-  README for the DISTRIBUTION repository (binaries only, no source code).
-  Before publishing:
-    1. Put the screenshots in images/ using the file names below
-       (or adjust the paths in the "Screenshots" section).
-    2. Create release v1.0.0 with FyTtDev-Setup-x64.exe, the portable zip and SHA256SUMS.txt.
-    3. Optionally enable the version badge by replacing ACCOUNT.
-  Never copy this file into the source repository.
--->
-
 # FyTtDev
 
 **Hardware monitoring and control for Thermaltake devices and ASUS / MSI motherboards on
