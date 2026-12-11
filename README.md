@@ -8,7 +8,7 @@ Windows:** fans, RGB lighting, LCD screens and profiles, in a single interface.
 ![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011%20x64-0078D4)
 ![Source](https://img.shields.io/badge/source%20code-closed-lightgrey)
 
-[![Latest release](https://img.shields.io/github/v/release/skyburt/FyTtDev-Download)](https://github.com/skyburt/FyTtDev-Download/releases/latest)
+[![Latest release](https://img.shields.io/github/v/release/skyburt/FyTtDev)](https://github.com/skyburt/FyTtDev/releases/latest)
 
 
 > ⚠️ **Unofficial project**, not affiliated with Thermaltake, ASUS or MSI. Provided
